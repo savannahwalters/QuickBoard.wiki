@@ -7,24 +7,34 @@ This document outlines every possible action within QuickBoard and how to trigge
 | Action | Keyboard + Mouse (Standard) | Keyboard Only (A11y & Power Users) | Touch / Mouse Only |
 | :--- | :--- | :--- | :--- |
 | **New Board** | Click `+ Add Board` button | `Cmd/Ctrl + N` | Tap `+ Add Board` button |
-| **Duplicate Board** | Click `Duplicate` icon | `Cmd/Ctrl + D` | Tap `Duplicate` icon |
-| **Clear Board** | Click `Clear` icon | `Cmd/Ctrl + X` | Tap `Clear` icon |
+| **Duplicate Board** | Click `Duplicate` icon | `Cmd/Ctrl + D` | Tap `Duplicate` icon, Double-Tap on board preview |
+| **Delete Board** | Click `Delete` icon | `Cmd/Ctrl + Backspace` | Tap `Delete` icon |
+| **Copy Selection** | `Cmd/Ctrl + C` | `Cmd/Ctrl + C` | ??? |
+| **Paste Selection** | `Cmd/Ctrl + V` | `Cmd/Ctrl + V` | ??? |
+| **Cut Selection** | `Cmd/Ctrl + X` | `Cmd/Ctrl + X` | ??? |
 | **Add Audio Lane** | Click `+ Add Audio` button | `Cmd/Ctrl + Shift + N` | Tap `+ Add Audio` button |
-| **Save Project** | Click `Save` icon | `Cmd/Ctrl + S` | Tap `Save` icon |
-| **Open Project** | Click `Open` icon | `Cmd/Ctrl + O` | Tap `Open` icon |
-| **Export Video** | Click `Export` > `Video` | `Tab` to Export menu > `Enter` | Tap `Export` > `Video` |
-| **Undo** | Click `Undo` arrow | `Cmd/Ctrl + Z` | Tap `Undo` arrow |
-| **Redo** | Click `Redo` arrow | `Cmd/Ctrl + Shift + Z` | Tap `Redo` arrow |
+| **Save Project** | Click `Save` in menu | `Cmd/Ctrl + S` | Tap `Save` in menu |
+| **Save Project** | Click `Save As` in menu | `Cmd/Ctrl + Shift + S` | Tap `Save As` in menu |
+| **Open Project** | Click `Open` in menu | `Cmd/Ctrl + O` | Tap `Open` in menu |
+| **Export** | Click `Export` in menu | `Tab` to Export menu > `Enter` or `Cmd/Ctrl + E` | Tap `Export` in menu |
+| **Undo** | Click `Undo` in menu | `Cmd/Ctrl + Z` | Tap `Undo` in menu |
+| **Redo** | Click `Redo` in menu | `Cmd/Ctrl + Shift + Z` or `Cmd/Ctrl + Y` | Tap `Redo` in menu |
 
 ## 🎨 Canvas & Drawing Actions
-
+(User must be focused on canvas!)
 | Action | Keyboard + Mouse (Standard) | Keyboard Only (A11y & Power Users) | Touch / Mouse Only |
 | :--- | :--- | :--- | :--- |
 | **Draw / Erase** | Click & Drag on Canvas | *N/A (Drawing requires pointing device)* | Finger or Stylus drag |
-| **Switch to Brush** | Click Brush icon | Press `B` | Tap Brush icon |
-| **Switch to Eraser** | Click Eraser icon | Press `E` | Tap Eraser icon |
+| **Switch to Draw Category** | Click Draw icon | Press `D` | Tap Draw icon |
+| **Switch to Shape Category** | Click Shape icon | Press `S` | Tap Shape icon |
+| **Switch to Eraser Category** | Click Eraser icon | Press `E` | Tap Eraser icon |
+| **Switch to Bucket Category** | Click Bucket icon | Press `F` | Tap Bucket icon |
+| **Select Tool in Category** | Right Click or Hold Click on Category icon | Tab to Category Icon, Enter for Submenu, Tab through Submenu | Hold Tap on Category Icon |
+| **Switch to Next Tool in Selected Category** | Press `N` | Press `N` | N/A |
+| **Switch to Previous Tool in Selected Category** | Press `B` | Press `B` | N/A |
 | **Change Color** | Click Color Picker > Select | `Tab` to Picker > Arrow Keys > `Enter` | Tap Color Picker > Tap Color |
-| **Change Stroke Size**| Drag Size Slider | `Tab` to Slider > `Left/Right Arrows` | Swipe/Drag Size Slider |
+| **Change Property Slider**| Drag Slider | `Tab` to Slider > `Left/Right Arrows` | Swipe/Drag Slider |
+| **Clear Board** | Click `Clear` icon | `Cmd/Ctrl + Shift + Backspace` | Tap `Clear` icon |
 
 ## ⏱️ Timeline & Sequencing
 
@@ -34,6 +44,10 @@ This document outlines every possible action within QuickBoard and how to trigge
 | **Select Board/Audio**| Click the clip on timeline | `Tab` through clips > `Enter` | Tap the clip |
 | **Delete Board/Audio**| Hover clip > Click `×` | Select clip > Press `Delete` or `Backspace` | Tap clip > Tap `×` button |
 | **Scrub Timeline** | Click & Drag along Ruler | `Left / Right Arrow` keys | Swipe left/right along Ruler |
+| **Jump to Previous Board** | Click Jump Previous Board Button | Press `,` key | Tap Jump Previous Board Button |
+| **Jump to Next Board** | Click Jump Next Board Button | Press `.` key | Tap Jump Next Board Button |
+| **Jump to Beginning** | Click Jump to Beginning Button | Press `Cmd/Ctrl + ,` key | Tap Jump to Beginning |
+| **Jump to End** | Click Jump to End Button | Press `Cmd/Ctrl + .` key | Tap Jump to End Button |
 | **Reorder Clips** | Click & Drag clip left/right | Select clip > `Shift + Left/Right Arrows` | Long-press clip > Drag |
 | **Change Duration** | Click & Drag clip edges | Select clip > `Alt + Left/Right Arrows` | Drag clip edge handles |
 | **Zoom In/Out** | Click `+ / -` or `Ctrl + Scroll` | Press `+ / -` keys | Pinch in/out on timeline area |
