@@ -25,8 +25,10 @@ This document outlines every possible action within QuickBoard and how to trigge
 | Action | Keyboard + Mouse (Standard) | Keyboard Only (A11y & Power Users) | Touch / Mouse Only |
 | :--- | :--- | :--- | :--- |
 | **Draw / Erase** | Click & Drag on Canvas | *N/A (Drawing requires pointing device)* | Finger or Stylus drag |
+| **Switch to Select** | Click Select icon | Press `S` | Tap Shape icon |
+| **Insert Image** | Click Image icon | Press `I` | Tap Image icon |
 | **Switch to Draw Category** | Click Draw icon | Press `D` | Tap Draw icon |
-| **Switch to Shape Category** | Click Shape icon | Press `S` | Tap Shape icon |
+| **Switch to Shape Category** | Click Shape icon | Press `H` | Tap Shape icon |
 | **Switch to Eraser Category** | Click Eraser icon | Press `E` | Tap Eraser icon |
 | **Switch to Bucket Category** | Click Bucket icon | Press `F` | Tap Bucket icon |
 | **Select Tool in Category** | Right Click or Hold Click on Category icon | Tab to Category Icon, Enter for Submenu, Tab through Submenu | Hold Tap on Category Icon |
@@ -48,9 +50,13 @@ This document outlines every possible action within QuickBoard and how to trigge
 | **Jump to Next Board** | Click Jump Next Board Button | Press `.` key | Tap Jump Next Board Button |
 | **Jump to Beginning** | Click Jump to Beginning Button | Press `Cmd/Ctrl + ,` key | Tap Jump to Beginning |
 | **Jump to End** | Click Jump to End Button | Press `Cmd/Ctrl + .` key | Tap Jump to End Button |
-| **Reorder Clips** | Click & Drag clip left/right | Select clip > `Shift + Left/Right Arrows` | Long-press clip > Drag |
-| **Change Duration** | Click & Drag clip edges | Select clip > `Alt + Left/Right Arrows` | Drag clip edge handles |
+| **Reorder Board** | Click & Drag board left/right | Select clip > `Shift + Left/Right Arrows` | Long-press clip > Drag |
+| **Change Duration of Board** | Click & Drag board edges or Change duration value | Select board > `Alt + Left/Right Arrows` or Change duration value | Drag board edge handles |
 | **Zoom In/Out** | Click `+ / -` or `Ctrl + Scroll` | Press `+ / -` keys | Pinch in/out on timeline area |
+| **Change Volume** | Drag handle over audio clip | Tab to select audio clip, `Up/Down Arrows` | Drag handle over audio clip |
+| **Add Audio Clip** | Double-click in audio lane | `Cmd/Ctrl + I` (default to an empty audio lane) | Double-tap in audio lane | 
+| **Reorder Audio Clips** | Click & Drag clip left/right | Select clip > `Shift + Left/Right Arrows` | Long-press clip > Drag |
+| **Change Audio Clip Duration** | Click & Drag clip edges | Select clip > `Alt + Left/Right Arrows` | Drag clip edge handles |
 
 ## 📝 Script & Formatting
 
